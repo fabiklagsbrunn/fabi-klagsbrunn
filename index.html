@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151411">
+  <meta name="description" content="Fabíola Klagsbrunn — professora de dança, artista e coreógrafa no Rio de Janeiro. Uma trajetória que atravessa o bolero, a gafieira, os palcos, a televisão e o carnaval.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fabíola Klagsbrunn | Uma vida em movimento">
+  <meta property="og:description" content="Conheça a trajetória de Fabíola Klagsbrunn no universo da dança.">
+  <meta property="og:locale" content="pt_BR">
+  <title>Fabíola Klagsbrunn — Uma vida em movimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #151411;
+      --ink-soft: #211f1a;
+      --paper: #f3efe6;
+      --paper-deep: #e8e0d2;
+      --muted: #aaa397;
+      --muted-dark: #6e685f;
+      --gold: #c9a56b;
+      --gold-light: #e2c99c;
+      --line-dark: rgba(243,239,230,.14);
+      --line-light: rgba(21,20,17,.15);
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body { margin: 0; background: var(--ink); color: var(--paper); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .skip-link { position: absolute; left: 12px; top: -60px; z-index: 1000; background: var(--gold-light); color: var(--ink); padding: 12px 16px; }
+    .skip-link:focus { top: 12px; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold); font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+    .serif { font-family: var(--serif); font-weight: 500; }
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(21,20,17,.91); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line-dark); }
+    .nav-wrap { height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 26px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: max-content; }
+    .brand-mark { display: grid; place-items: center; width: 39px; height: 39px; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold-light); font-family: var(--serif); font-size: 17px; letter-spacing: -.08em; }
+    .brand-copy { display: grid; gap: 2px; }
+    .brand-copy strong { font-size: 11px; letter-spacing: .16em; }
+    .brand-copy small { font-size: 9px; color: var(--muted); letter-spacing: .18em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 32px); }
+    .nav-links a { color: #d6d0c5; font-size: 11px; transition: color .2s ease; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--gold-light); }
+    .nav-contact { border: 1px solid rgba(201,165,107,.65); padding: 11px 15px; color: var(--gold-light) !important; }
+    .menu-toggle { display: none; border: 1px solid var(--line-dark); color: var(--paper); background: transparent; width: 42px; height: 42px; cursor: pointer; }
+    .hero { position: relative; overflow: hidden; min-height: 690px; display: flex; align-items: center; border-bottom: 1px solid var(--line-dark); }
+    .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 76% 48%, rgba(201,165,107,.13), transparent 38%), linear-gradient(120deg, transparent 48%, rgba(255,255,255,.018) 48.1%, transparent 48.3%); pointer-events: none; }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 40px; padding-top: 84px; padding-bottom: 94px; }
+    .hero-copy { position: relative; z-index: 2; }
+    .hero h1 { max-width: 720px; margin: 27px 0 22px; font-family: var(--serif); font-size: clamp(58px, 7.6vw, 104px); line-height: .98; letter-spacing: -.055em; font-weight: 500; }
+    .hero h1 em { color: var(--gold-light); font-weight: 500; }
+    .hero-lead { max-width: 480px; color: #c6c0b5; font-size: 15px; line-height: 1.85; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .button { display: inline-flex; justify-content: center; align-items: center; gap: 12px; min-height: 48px; padding: 0 19px; border: 1px solid var(--gold); color: var(--ink); background: var(--gold-light); font-size: 11px; font-weight: 700; letter-spacing: .06em; transition: transform .2s ease, background .2s ease; }
+    .button:hover { transform: translateY(-2px); background: #ecd8b4; }
+    .button-quiet { color: var(--paper); border-color: var(--line-dark); background: transparent; }
+    .button-quiet:hover { background: rgba(255,255,255,.06); }
+    .hero-art { min-height: 440px; position: relative; display: grid; place-items: center; }
+    .orbit { position: absolute; width: min(37vw, 440px); aspect-ratio: 1; border: 1px solid rgba(201,165,107,.28); border-radius: 50%; transform: rotate(-21deg); }
+    .orbit::before, .orbit::after { content: ""; position: absolute; inset: 8%; border: 1px solid rgba(201,165,107,.2); border-radius: 47% 53% 58% 42% / 44% 43% 57% 56%; transform: rotate(54deg); }
+    .orbit::after { inset: 17%; transform: rotate(-45deg); border-color: rgba(243,239,230,.13); }
+    .art-number { position: absolute; top: 11%; right: 5%; color: rgba(226,201,156,.6); font-family: var(--serif); font-size: 13px; letter-spacing: .12em; }
+    .dance-mark { position: relative; width: min(28vw, 320px); aspect-ratio: .78; }
+    .dance-mark svg { width: 100%; height: 100%; overflow: visible; }
+    .art-note { position: absolute; bottom: 12%; left: 1%; max-width: 140px; color: var(--muted); font-size: 9px; line-height: 1.7; letter-spacing: .14em; text-transform: uppercase; }
+    .hero-bottom { position: absolute; left: 0; right: 0; bottom: 0; border-top: 1px solid var(--line-dark); }
+    .hero-bottom-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 57px; color: var(--muted); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; }
+    .hero-bottom strong { color: var(--gold-light); font-weight: 500; }
+    .intro { background: var(--paper); color: var(--ink); padding: 112px 0 108px; }
+    .intro-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 9%; align-items: start; }
+    .section-index { font-family: var(--serif); color: #b6a58c; font-size: 15px; }
+    .intro h2, .section-heading h2 { margin: 20px 0 0; font-family: var(--serif); font-weight: 500; font-size: clamp(39px, 5vw, 63px); line-height: 1.05; letter-spacing: -.04em; }
+    .intro h2 em { color: #9a7445; }
+    .intro-text { padding-top: 30px; max-width: 680px; }
+    .intro-text p { margin: 0 0 18px; color: #514b42; font-size: 15px; line-height: 1.95; }
+    .intro-text p:first-child { color: #29251f; font-size: 19px; line-height: 1.7; }
+    .intro-signature { margin-top: 30px; color: #8a775c; font-family: var(--serif); font-size: 22px; font-style: italic; }
+    .specialties { padding: 106px 0; background: var(--ink-soft); }
+    .section-heading { max-width: 690px; }
+    .section-heading h2 { color: var(--paper); }
+    .section-heading p { margin: 20px 0 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+    .specialty-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 56px; }
+    .specialty-card { position: relative; overflow: hidden; min-height: 320px; padding: 36px; border: 1px solid var(--line-dark); background: linear-gradient(145deg, rgba(201,165,107,.09), transparent 60%); }
+    .specialty-card:nth-child(2) { background: linear-gradient(145deg, rgba(243,239,230,.055), transparent 60%); }
+    .specialty-card .card-no { color: var(--gold); font-family: var(--serif); font-size: 14px; }
+    .specialty-card h3 { margin: 34px 0 14px; font-family: var(--serif); font-size: 42px; font-weight: 500; }
+    .specialty-card p { max-width: 450px; color: #c2bbaf; font-size: 13px; line-height: 1.9; }
+    .card-rule { width: 48px; height: 1px; background: var(--gold); margin-top: 26px; }
+    .specialty-card::after { content: ""; position: absolute; right: -45px; bottom: -95px; width: 220px; height: 220px; border: 1px solid rgba(201,165,107,.22); border-radius: 50%; box-shadow: 0 0 0 20px rgba(201,165,107,.025), 0 0 0 42px rgba(201,165,107,.02); }
+    .career { padding: 112px 0; background: var(--paper); color: var(--ink); }
+    .career .section-heading h2 { color: var(--ink); }
+    .career .section-heading p { color: var(--muted-dark); }
+    .timeline { margin-top: 65px; display: grid; grid-template-columns: 230px 1fr; border-top: 1px solid var(--line-light); }
+    .timeline-item { display: contents; }
+    .timeline-label { padding: 30px 24px 30px 0; border-bottom: 1px solid var(--line-light); color: #957d5b; font-size: 10px; line-height: 1.6; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .timeline-content { padding: 27px 0 30px 34px; border-bottom: 1px solid var(--line-light); position: relative; }
+    .timeline-content::before { content: ""; position: absolute; width: 7px; height: 7px; top: 35px; left: -4px; background: var(--gold); border-radius: 50%; }
+    .timeline-content h3 { margin: 0 0 10px; font-family: var(--serif); font-size: 25px; font-weight: 500; }
+    .timeline-content p { max-width: 710px; margin: 0; color: #625b51; font-size: 13px; line-height: 1.9; }
+    .places { padding: 108px 0; background: #e8e0d2; color: var(--ink); }
+    .places .section-heading h2 { color: var(--ink); }
+    .places .section-heading p { color: #6e675e; }
+    .places-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; margin-top: 52px; }
+    .place-group { border-top: 1px solid var(--line-light); padding-top: 22px; }
+    .place-group h3 { margin: 0 0 22px; font-family: var(--serif); font-size: 25px; font-weight: 500; }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+    .chip { padding: 10px 13px; border: 1px solid rgba(21,20,17,.2); color: #494238; font-size: 11px; line-height: 1.3; }
+    .feature { padding: 108px 0; background: var(--ink); }
+    .feature-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 9%; align-items: start; }
+    .feature-title { position: sticky; top: 120px; }
+    .feature-title h2 { margin: 22px 0; font-family: var(--serif); font-size: clamp(42px, 5vw, 65px); line-height: 1.03; font-weight: 500; letter-spacing: -.04em; }
+    .feature-title p { color: var(--muted); font-size: 13px; line-height: 1.9; }
+    .feature-list { border-top: 1px solid var(--line-dark); }
+    .feature-row { padding: 27px 0; border-bottom: 1px solid var(--line-dark); }
+    .feature-row h3 { margin: 0 0 11px; color: var(--gold-light); font-family: var(--serif); font-size: 24px; font-weight: 500; }
+    .feature-row p { margin: 0; color: #c1baae; font-size: 13px; line-height: 1.85; }
+    .feature-row .mini-label { display: block; margin-bottom: 8px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+    .congress { padding: 92px 0; background: #26231e; }
+    .congress-inner { display: grid; grid-template-columns: .72fr 1.28fr; gap: 8%; align-items: center; }
+    .congress h2 { margin: 17px 0 0; font-family: var(--serif); font-size: clamp(36px, 4vw, 51px); line-height: 1.08; font-weight: 500; }
+    .congress-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 30px; border-top: 1px solid var(--line-dark); }
+    .congress-list span { padding: 17px 0; border-bottom: 1px solid var(--line-dark); color: #d0c9bd; font-size: 12px; line-height: 1.5; }
+    .closing { position: relative; overflow: hidden; background: var(--gold-light); color: var(--ink); padding: 100px 0; }
+    .closing::after { content: "FK"; position: absolute; right: 3%; bottom: -35%; color: rgba(21,20,17,.055); font-family: var(--serif); font-size: clamp(230px, 35vw, 470px); line-height: 1; pointer-events: none; }
+    .closing-inner { position: relative; z-index: 1; max-width: 760px; }
+    .closing .eyebrow { color: #715633; }
+    .closing h2 { margin: 20px 0 18px; font-family: var(--serif); font-size: clamp(44px, 6vw, 76px); font-weight: 500; line-height: 1; letter-spacing: -.045em; }
+    .closing p { max-width: 540px; color: #534633; font-size: 14px; line-height: 1.8; }
+    .closing .button { margin-top: 18px; color: var(--paper); border-color: var(--ink); background: var(--ink); }
+    .closing .button:hover { background: #343027; }
+    .site-footer { background: var(--ink); padding: 34px 0; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted); font-size: 10px; line-height: 1.8; }
+    .footer-inner strong { color: var(--paper); font-weight: 600; letter-spacing: .1em; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a:hover { color: var(--gold-light); }
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+    @media (max-width: 850px) {
+      .nav-links { gap: 13px; }
+      .nav-links a { font-size: 10px; }
+      .hero-grid { grid-template-columns: 1fr .72fr; gap: 14px; }
+      .hero-art { min-height: 360px; }
+      .intro-grid, .feature-grid { gap: 5%; }
+      .timeline { grid-template-columns: 170px 1fr; }
+      .places-layout { gap: 35px; }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 36px, var(--max)); }
+      .nav-wrap { height: 68px; }
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 14px 18px 22px; background: #1b1915; border-bottom: 1px solid var(--line-dark); flex-direction: column; align-items: stretch; gap: 0; }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 13px 4px; border-bottom: 1px solid var(--line-dark); font-size: 12px; }
+      .nav-links .nav-contact { margin-top: 12px; text-align: center; border: 1px solid rgba(201,165,107,.65); }
+      .hero { min-height: auto; }
+      .hero-grid { grid-template-columns: 1fr; padding-top: 82px; padding-bottom: 112px; }
+      .hero h1 { font-size: clamp(56px, 15vw, 84px); }
+      .hero-lead { font-size: 14px; }
+      .hero-art { position: absolute; width: 47%; min-height: 240px; right: -8%; top: 31%; opacity: .28; pointer-events: none; }
+      .orbit { width: 100%; }
+      .dance-mark { width: 78%; }
+      .art-number, .art-note { display: none; }
+      .hero-copy { max-width: 560px; }
+      .hero-bottom-inner { min-height: 51px; font-size: 8px; letter-spacing: .1em; }
+      .hero-bottom-inner span:last-child { display: none; }
+      .intro, .career { padding: 78px 0; }
+      .intro-grid, .feature-grid, .congress-inner { grid-template-columns: 1fr; gap: 20px; }
+      .intro-text { padding-top: 0; }
+      .specialties, .feature { padding: 78px 0; }
+      .specialty-grid { grid-template-columns: 1fr; margin-top: 38px; }
+      .specialty-card { min-height: 270px; padding: 28px; }
+      .specialty-card h3 { margin-top: 25px; }
+      .timeline { grid-template-columns: 1fr; margin-top: 42px; }
+      .timeline-label { padding: 23px 0 0; border-bottom: 0; }
+      .timeline-content { padding: 9px 0 25px 18px; }
+      .timeline-content::before { top: 18px; left: 0; }
+      .places { padding: 78px 0; }
+      .places-layout { grid-template-columns: 1fr; gap: 35px; margin-top: 38px; }
+      .feature-title { position: static; }
+      .congress { padding: 76px 0; }
+      .congress-list { margin-top: 12px; }
+      .congress-list span { font-size: 11px; }
+      .closing { padding: 78px 0; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Fabíola Klagsbrunn — início">
+        <span class="brand-mark">FK</span>
+        <span class="brand-copy"><strong>FABÍOLA KLAGSBRUNN</strong><small>Professora de dança</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h18M3 17h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#bolero-gafieira">Bolero &amp; Gafieira</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#palcos">Palcos &amp; TV</a>
+        <a class="nav-contact" href="#contato">Contato ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Rio de Janeiro · Brasil</span>
+          <h1>Uma vida<br>em <em>movimento.</em></h1>
+          <p class="hero-lead">A dança como linguagem, encontro e história. Conheça a trajetória de Fabíola Klagsbrunn entre os salões, os palcos, a televisão e a cultura popular brasileira.</p>
+          <div class="hero-actions">
+            <a class="button" href="#trajetoria">Conheça a trajetória <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#contato">Entre em contato <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit"></div>
+          <span class="art-number">MOVIMENTO Nº 01</span>
+          <div class="dance-mark">
+            <svg viewBox="0 0 320 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M166 31C198 70 218 106 205 148C192 189 146 208 118 244C88 282 91 337 124 383" stroke="#C9A56B" stroke-width="1.3"/>
+              <path d="M213 43C174 91 153 129 162 166C171 203 219 227 226 266C234 310 194 354 156 394" stroke="#E2C99C" stroke-width="1.3" opacity=".8"/>
+              <path d="M110 57C143 91 153 127 132 163C111 200 65 220 67 267C69 313 111 344 146 365" stroke="#F3EFE6" stroke-width="1" opacity=".5"/>
+              <path d="M164 76C184 104 182 125 158 146C137 165 114 177 114 202C114 226 138 242 163 255C194 271 206 292 191 321" stroke="#C9A56B" stroke-width="2" opacity=".75"/>
+              <circle cx="174" cy="44" r="9" fill="#C9A56B"/>
+              <circle cx="113" cy="55" r="5" fill="#E2C99C"/>
+              <path d="M76 286C119 261 159 263 194 287C218 304 239 340 248 377" stroke="#C9A56B" stroke-width="1" opacity=".65"/>
+              <path d="M47 345C97 318 144 325 176 348C193 361 205 382 210 401" stroke="#F3EFE6" stroke-width="1" opacity=".4"/>
+            </svg>
+          </div>
+          <span class="art-note">Corpo, ritmo<br>e expressão.</span>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <div class="container hero-bottom-inner">
+          <span><strong>Bolero</strong> · <strong>Gafieira</strong> · Dança de salão</span>
+          <span>Arte que se vive no corpo</span>
+          <span>Professora · Artista · Coreógrafa</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="sobre">
+      <div class="container intro-grid">
+        <div class="reveal">
+          <span class="section-index">01 / SOBRE</span>
+          <h2 class="serif">Uma trajetória feita de <em>ritmo e presença.</em></h2>
+        </div>
+        <div class="intro-text reveal">
+          <p>Desde a infância, a dança faz parte da vida de Fabíola Klagsbrunn. Uma jornada construída em diferentes linguagens do corpo — do ballet e da dança de salão às manifestações populares, ao esporte e às experiências artísticas.</p>
+          <p>Professora de dança, artista e coreógrafa, Fabíola reúne vivências em salões tradicionais do Rio de Janeiro, companhias de dança, congressos, espetáculos, produções de televisão e desfiles de carnaval. Sua história tem no bolero e na gafieira dois de seus fios condutores.</p>
+          <p>Este espaço reúne passagens, encontros e trabalhos que ajudam a contar esse percurso: uma memória viva de dedicação à dança e à cultura brasileira.</p>
+          <div class="intro-signature">Fabíola Klagsbrunn</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="specialties" id="bolero-gafieira">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">02 / RITMOS QUE MARCAM A TRAJETÓRIA</span>
+          <h2>Entre a elegância do bolero e a energia da gafieira.</h2>
+          <p>Do trabalho nos salões à participação em eventos e competições, esses ritmos ocupam um lugar especial na trajetória artística de Fabíola.</p>
+        </div>
+        <div class="specialty-grid">
+          <article class="specialty-card reveal">
+            <span class="card-no">01 — CONEXÃO, MUSICALIDADE E ELEGÂNCIA</span>
+            <h3>Bolero</h3>
+            <p>Uma relação construída na dança de salão e ampliada por experiências em diferentes espaços e encontros de dança. Entre as atuações de Fabíola está a participação como jurada em campeonato de bolero.</p>
+            <div class="card-rule"></div>
+          </article>
+          <article class="specialty-card reveal">
+            <span class="card-no">02 — CULTURA DE SALÃO E EXPRESSÃO CARIOCA</span>
+            <h3>Gafieira</h3>
+            <p>Presença no universo da dança de salão carioca, com participação no Campeonato Gafieira Brasil e vivências em academias, companhias, apresentações e projetos ligados à dança.</p>
+            <div class="card-rule"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="career" id="trajetoria">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">03 / CAMINHO ARTÍSTICO</span>
+          <h2>Uma história em muitos movimentos.</h2>
+          <p>Uma seleção das experiências que formaram seu repertório corporal e artístico — da infância às atuações profissionais.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-label">As primeiras vivências</div>
+            <div class="timeline-content">
+              <h3>O corpo como território de descoberta</h3>
+              <p>Desde a infância, praticou ballet, dança de salão, ginástica rítmica desportiva (GRD) e danças israelitas. Também teve experiências no jiu-jitsu (BJJ), handebol no Colégio Israelita Brasileiro (A. Liessin), natação no Guanabara Clube, futebol de areia feminino federado pelo Vasco da Gama e capoeira.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-label">Aos 13 anos</div>
+            <div class="timeline-content">
+              <h3>O encontro com a dança de salão</h3>
+              <p>Fez aulas de dança de salão com a professora Raquel Mesquita, na Rua Corrêa Dutra, no Flamengo — uma experiência marcante no início de seu caminho na dança.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-label">Formação e prática</div>
+            <div class="timeline-content">
+              <h3>Salões, academias e diferentes ritmos</h3>
+              <p>Ampliou sua vivência em dança de salão no Clube Vera Cruz, Tijuca Tênis Clube, Olaria Atlético Clube, ACM e ABB Tijuca. Estudou salsa na Academia Performance, no Leblon, e frequentou o Estúdio de Dança Marquinhos Copacabana e o Estúdio de Dança Jimmy de Oliveira.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-label">Companhias e espetáculos</div>
+            <div class="timeline-content">
+              <h3>Da sala de aula para o palco</h3>
+              <p>Integrou a companhia infantil de dança Pés do Brasil, de Raquel Mesquita, a Cia. Aérea Máfia do Cassino e a companhia de dança de Cristiano Salgado. Participou de apresentações e shows, incluindo trabalhos com Farofa Carioca e Lafayette.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-label">Atuação artística</div>
+            <div class="timeline-content">
+              <h3>Criação, avaliação e cultura popular</h3>
+              <p>Atuou como jurada em campeonato de bolero e como coreógrafa de comissão de frente e ala em trabalhos ligados às escolas de samba São Clemente, Tuiuti e Alegria da Zona Sul. Também participou do Campeonato Gafieira Brasil.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="places" id="espacos">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">04 / LUGARES E ENCONTROS</span>
+          <h2>Espaços que fazem parte do percurso.</h2>
+          <p>Clubes, academias e estúdios que aparecem na história de formação e prática de Fabíola.</p>
+        </div>
+        <div class="places-layout">
+          <div class="place-group reveal">
+            <h3>Dança de salão</h3>
+            <div class="chips">
+              <span class="chip">Clube Vera Cruz</span>
+              <span class="chip">Tijuca Tênis Clube</span>
+              <span class="chip">Olaria Atlético Clube</span>
+              <span class="chip">ACM — Forró e dança de salão</span>
+              <span class="chip">ABB Tijuca</span>
+            </div>
+          </div>
+          <div class="place-group reveal">
+            <h3>Estudos e outras linguagens</h3>
+            <div class="chips">
+              <span class="chip">Academia Performance — Salsa</span>
+              <span class="chip">Estúdio Marquinhos Copacabana</span>
+              <span class="chip">Estúdio Jimmy de Oliveira</span>
+              <span class="chip">Raquel Mesquita</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="palcos">
+      <div class="container feature-grid">
+        <div class="feature-title reveal">
+          <span class="eyebrow">05 / PALCOS, TELAS E CARNAVAL</span>
+          <h2>A dança em cena.</h2>
+          <p>Experiências que expandem a dança para além dos salões, em trabalhos coletivos, produções audiovisuais e manifestações da cultura popular.</p>
+        </div>
+        <div class="feature-list">
+          <article class="feature-row reveal">
+            <span class="mini-label">Televisão · novelas e minissérie</span>
+            <h3>Participações em produções</h3>
+            <p><em>O Clone</em>, <em>Salve Jorge</em>, <em>Caminho das Índias</em> e a minissérie <em>O Quinto dos Infernos</em>.</p>
+          </article>
+          <article class="feature-row reveal">
+            <span class="mini-label">Carnaval · criação coreográfica</span>
+            <h3>Comissões de frente e alas</h3>
+            <p>Atuação como coreógrafa em trabalhos ligados à São Clemente, Tuiuti e Alegria da Zona Sul.</p>
+          </article>
+          <article class="feature-row reveal">
+            <span class="mini-label">Companhias · shows e apresentações</span>
+            <h3>Experiências de palco</h3>
+            <p>Passagens pelas companhias Pés do Brasil, Cia. Aérea Máfia do Cassino e companhia de Cristiano Salgado; shows com Farofa Carioca e Lafayette.</p>
+          </article>
+          <article class="feature-row reveal">
+            <span class="mini-label">Televisão · programa</span>
+            <h3>Encontro com Fátima Bernardes</h3>
+            <p>Participação no programa Encontro com Fátima Bernardes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="congress">
+      <div class="container congress-inner">
+        <div class="reveal">
+          <span class="eyebrow">06 / TROCAS E APRENDIZADO</span>
+          <h2>Conhecimento que circula. Dança que conecta.</h2>
+        </div>
+        <div class="congress-list reveal">
+          <span>BSB Danças</span>
+          <span>Balança Brasília</span>
+          <span>Congresso de Dança Costão do Santinho — Florianópolis</span>
+          <span>Congresso Brasileiro de Tango — Belo Horizonte</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" id="contato">
+      <div class="container closing-inner reveal">
+        <span class="eyebrow">VAMOS CONVERSAR?</span>
+        <h2>A dança aproxima.<br>O próximo passo começa aqui.</h2>
+        <p>Para convites, projetos, aulas, apresentações e parcerias, entre em contato com Fabíola Klagsbrunn.</p>
+        <a class="button" href="https://wa.me/5521970023845?text=Ol%C3%A1%2C%20Fab%C3%ADola!%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer">
+          Conversar pelo WhatsApp <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>FABÍOLA KLAGSBRUNN</strong><br>Professora de dança · Rio de Janeiro, Brasil</div>
+      <div class="footer-links">
+        <a href="tel:+5521970023845">(21) 97002-3845</a>
+        <a href="#inicio">Voltar ao topo ↑</a>
+      </div>
+      <span>© <span id="year">2026</span> · Todos os direitos reservados</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Abrir menu');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
